@@ -1,0 +1,22 @@
+[
+  {"id": 1, "type": "in", "question": "What is the difference between the weight and the bias of a neuron?", "pages": [5], "facts": [["multipl"], ["added", "adds", "add "]]},
+  {"id": 2, "type": "in", "question": "What does the ReLU activation function return?", "pages": [6], "facts": [["\\b0\\b", "zero"], ["negative", "max\\s*\\(\\s*0", "(larger|maximum) of (0|zero)"], ["positive", "equal to the input", "max"]]},
+  {"id": 3, "type": "in", "question": "Who introduced the perceptron and when?", "pages": [8], "facts": [["Rosenblatt", "Rosenblett"], ["1957"]]},
+  {"id": 4, "type": "in", "question": "What is backpropagation?", "pages": [12], "facts": [["algorithm"], ["weights"], ["error", "loss", "minimi[sz]e the difference"]]},
+  {"id": 5, "type": "in", "question": "What is an epoch in neural network training?", "pages": [15], "facts": [["complete training cycle", "full training cycle", "complete (pass|cycle)", "one complete"]]},
+  {"id": 6, "type": "in", "question": "What are the vanishing and exploding gradient problems?", "pages": [19], "facts": [["explod[^.]*large", "large[^.]*explod"], ["vanish[^.]*(small|zero)", "(small|zero)[^.]*vanish"]]},
+  {"id": 7, "type": "in", "question": "How does an LSTM network overcome the problems of a simple RNN?", "pages": [19], "facts": [["memory[- ]cell"], ["long[- ]term", "long (time|sequence|period|span)"]]},
+  {"id": 8, "type": "in", "question": "What do pooling layers do in a CNN?", "pages": [26], "facts": [["down-?\\s?sampl", "reduc"], ["dimension"]]},
+  {"id": 9, "type": "in", "question": "What is semantic segmentation?", "pages": [26, 28], "facts": [["pixel"], ["class", "label", "categor"]]},
+  {"id": 10, "type": "in", "question": "Who created ELIZA?", "pages": [30], "facts": [["Weizenbaum"]]},
+  {"id": 11, "type": "in", "question": "When was the Transformer architecture introduced and in which paper?", "pages": [30], "facts": [["2017"], ["Attention Is All You Need"]]},
+  {"id": 12, "type": "in", "question": "What are the steps of speech recognition?", "pages": [33], "facts": [["acoustic"], ["language model"], ["decod"]]},
+  {"id": 13, "type": "out", "question": "Who won the 2022 FIFA World Cup?"},
+  {"id": 14, "type": "out", "question": "What is the capital of Egypt?"},
+  {"id": 15, "type": "out", "question": "How does photosynthesis work in plants?"},
+  {"id": 16, "type": "out", "question": "What is the time complexity of quicksort?"},
+  {"id": 17, "type": "out", "question": "What is dropout regularization?"},
+  {"id": 18, "type": "out", "question": "How does the K-means clustering algorithm work?"},
+  {"id": 19, "type": "out", "question": "How does batch normalization help a neural network?"},
+  {"id": 20, "type": "out", "question": "How do generative adversarial networks (GANs) work?"}
+]
